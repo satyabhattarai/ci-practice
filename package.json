@@ -1,0 +1,10 @@
+{
+  "name": "ci-practice",
+  "version": "1.0.0",
+  "description": "My first CI/CD PROJECT",
+  "main": "add.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "ISC"
+}
